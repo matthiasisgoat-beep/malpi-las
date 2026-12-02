@@ -1,0 +1,12 @@
+# Render Blueprint: "New > Blueprint" w Render czyta ten plik. Reczna konfiguracja (New > Web Service) tez dziala.
+services:
+  - type: web
+    name: malpi-las
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
