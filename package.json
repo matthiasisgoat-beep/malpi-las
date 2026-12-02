@@ -1,0 +1,11 @@
+{
+  "name": "malpi-las-serwer",
+  "version": "2.0.0",
+  "description": "Serwer online do gry Malpi Las (WebSocket + serwowanie gry)",
+  "type": "module",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
